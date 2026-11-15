@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Persona</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎭</text></svg>" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <a href="#/" class="brand"><span class="brand-logo">🎭</span><span class="brand-name" data-app-name>Persona</span></a>
+      <nav class="nav">
+        <a href="#/" data-nav="explore">🔍 Персонажи</a>
+        <a href="#/create" data-nav="create">✨ Создать</a>
+        <a href="#/mine" data-nav="mine">🗂 Мои персонажи</a>
+      </nav>
+      <div class="sidebar-section">Недавние чаты</div>
+      <div class="chat-list" id="chatList"></div>
+      <div class="account" id="account"></div>
+    </aside>
+    <button class="menu-btn" id="menuBtn" aria-label="Меню">☰</button>
+    <main class="main" id="view"></main>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
