@@ -1,0 +1,20 @@
+{
+  "name": "aurora-ai",
+  "version": "0.1.0",
+  "description": "Aurora AI — умный ИИ-ассистент для повседневных задач",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --watch --env-file-if-exists=.env server/index.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "express": "^4.22.3"
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a0e14" />
+  <title>Aurora AI</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <a href="#/" class="brand"><span class="logo" aria-hidden="true"></span><span class="brand-name" data-app-name>Aurora AI</span></a>
+      <a href="#/" class="btn primary new-chat" id="newChat">＋ Новый чат</a>
+      <input class="input search" id="chatSearch" type="search" placeholder="Поиск по чатам…" aria-label="Поиск по чатам" autocomplete="off" hidden />
+      <nav class="chat-list" id="chatList" aria-label="Чаты"></nav>
+      <div class="account" id="account"></div>
+    </aside>
+    <button class="menu-btn" id="menuBtn" aria-label="Меню">☰</button>
+    <div class="backdrop" id="backdrop"></div>
+    <main class="main" id="view"></main>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
